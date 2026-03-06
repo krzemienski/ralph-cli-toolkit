@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.backends"
+
+[project]
+name = "ralph-cli-toolkit"
+version = "0.1.0"
+description = "CLI toolkit for the Ralph orchestrator — task management and event emission"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "Nick Krzemienski" }]
+dependencies = []
+
+[project.scripts]
+ralph = "ralph_cli_toolkit.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ralph_cli_toolkit"]
